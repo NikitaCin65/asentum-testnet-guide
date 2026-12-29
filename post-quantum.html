@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Post-Quantum Matters — Asentum</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #0f1623;
+      --border: #1c2536;
+      --text: #e8edf5;
+      --muted: #8b9bb4;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.12);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    header {
+      margin-bottom: 48px;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 42px 0 16px;
+      letter-spacing: -0.3px;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+
+    .highlight {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 18px 22px;
+      margin: 28px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 16px 0 24px 20px;
+      color: var(--muted);
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin: 32px 0;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    a.back {
+      display: inline-block;
+      margin-top: 40px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    a.back:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="label">Asentum · Research</div>
+      <h1>Why Post-Quantum Matters</h1>
+      <p class="subtitle">A calm look at the long-term security problem most blockchains still ignore.</p>
+    </header>
+
+    <p>
+      Almost every major blockchain today relies on classical public-key cryptography 
+      (mainly elliptic curve signatures). This cryptography is extremely secure against 
+      current computers. It is not secure against sufficiently powerful quantum computers.
+    </p>
+
+    <h2>The core problem</h2>
+    <p>
+      Algorithms such as ECDSA and RSA are based on mathematical problems that 
+      quantum computers can solve efficiently using Shor’s algorithm. Once a large-scale, 
+      stable quantum computer exists, an attacker could derive private keys from public keys.
+    </p>
+
+    <div class="highlight">
+      <p>
+        This is not only a future risk. Adversaries can already record public keys and 
+        transactions today, then decrypt or forge them later when quantum hardware becomes available 
+        (“harvest now, decrypt later”).
+      </p>
+    </div>
+
+    <h2>Why this is serious for blockchains</h2>
+    <ul>
+      <li>Blockchain history is permanent. Old transactions and addresses remain relevant for decades.</li>
+      <li>User funds are controlled by private keys. If those keys can be recovered, funds can be stolen.</li>
+      <li>Consensus itself often depends on digital signatures. Broken signatures break trust in the network.</li>
+      <li>Migrating a live chain to new cryptography later is complex, risky, and expensive.</li>
+    </ul>
+
+    <h2>What “post-quantum” actually means</h2>
+    <p>
+      Post-quantum cryptography uses mathematical problems that are believed to remain hard 
+      even for quantum computers (for example lattice-based schemes). These algorithms are 
+      being standardized by institutions such as NIST.
+    </p>
+
+    <p>
+      Building a blockchain with post-quantum signatures and cryptography from the start 
+      removes the need for a painful migration later and gives stronger long-term guarantees.
+    </p>
+
+    <div class="card">
+      <h3>Asentum’s approach</h3>
+      <p>
+        Asentum is designed as a post-quantum Layer 1 from day one. 
+        Instead of promising to “upgrade later”, the network uses quantum-resistant 
+        cryptography at the base layer. This is one of the clearer long-term differentiators 
+        in the current landscape of incentivized testnets.
+      </p>
+    </div>
+
+    <h2>Realistic timeline</h2>
+    <p>
+      No one knows exactly when cryptographically relevant quantum computers will arrive. 
+      Estimates vary from several years to more than a decade. 
+      What is clear is that the transition takes time — standards, implementations, 
+      audits, and ecosystem adoption all move slowly. Starting early is rational.
+    </p>
+
+    <p>
+      For users farming the Asentum testnet today, this is mostly background context. 
+      The practical activity remains the same: interact with the network, earn XP, 
+      and follow official announcements. The post-quantum design is the longer-term thesis.
+    </p>
+
+    <a class="back" href="https://nikitacin65.github.io/asentum-testnet-guide/">← Back to Guide</a>
+
+    <footer>
+      Community research note · Not official · DYOR · Information only
+    </footer>
+  </div>
+</body>
+</html>
