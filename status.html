@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asentum Status</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #0f1623;
+      --border: #1c2536;
+      --text: #e8edf5;
+      --muted: #8b9bb4;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.15);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      margin-bottom: 6px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-top: 18px;
+    }
+
+    .status-badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: #2d3a52;
+    }
+
+    .card-title {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .card-value {
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    a.link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    a.link-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    a.link-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+
+    a.link-btn.primary:hover {
+      background: #818cf8;
+      border-color: #818cf8;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 520px) {
+      .links {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Asentum <span>Status</span></div>
+      <p class="subtitle">Post-quantum L1 · Incentivized Testnet</p>
+      <div class="status-badge">Testnet Live</div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-title">Network</div>
+        <div class="card-value">Asentum Testnet</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Status</div>
+        <div class="card-value" style="color: var(--green)">Operational</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Focus</div>
+        <div class="card-value">XP Farming → Airdrop</div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a class="link-btn primary" href="https://airdrop.asentum.com" target="_blank" rel="noopener">Airdrop Dashboard</a>
+      <a class="link-btn" href="https://asentum.com" target="_blank" rel="noopener">Official Website</a>
+      <a class="link-btn" href="https://nikitacin65.github.io/asentum-testnet-guide/" target="_blank" rel="noopener">Community Guide</a>
+      <a class="link-btn" href="#" target="_blank" rel="noopener">Explorer</a>
+    </div>
+
+    <footer>
+      Community page · Not official · DYOR
+    </footer>
+  </div>
+</body>
+</html>
