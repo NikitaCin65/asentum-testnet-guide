@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asentum Testnet Guide</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #121826;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --border: #1f2937;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      padding: 8px 0;
+      padding-left: 24px;
+      position: relative;
+      color: var(--muted);
+    }
+
+    ul li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    a.btn:hover {
+      background: var(--accent-hover);
+    }
+
+    a.btn.secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    a.btn.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Asentum <span>Testnet</span></div>
+      <p class="tagline">Post-quantum L1 · Incentivized Testnet · XP → Airdrop</p>
+    </header>
+
+    <div class="card">
+      <h2>What is this?</h2>
+      <p>
+        Asentum is a post-quantum Layer 1. The incentivized testnet is live — 
+        almost everything you do on the network earns XP. XP is what the future airdrop is based on.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>How to start</h2>
+      <ul>
+        <li>Create a dedicated test wallet</li>
+        <li>Add the Asentum testnet</li>
+        <li>Claim test tokens from the faucet</li>
+        <li>Start interacting and earning XP</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Ways to earn XP</h2>
+      <ul>
+        <li>Swaps on Auras</li>
+        <li>Providing liquidity</li>
+        <li>Social activity</li>
+        <li>Sending transactions</li>
+        <li>Running a validator (highest rewards)</li>
+      </ul>
+      <p style="margin-top: 12px; font-size: 14px;">Daily caps exist on most actions to keep things fair.</p>
+    </div>
+
+    <div class="card">
+      <h2>Useful links</h2>
+      <div class="buttons">
+        <a class="btn" href="https://asentum.com" target="_blank" rel="noopener">Website</a>
+        <a class="btn secondary" href="https://airdrop.asentum.com" target="_blank" rel="noopener">Airdrop Dashboard</a>
+        <a class="btn secondary" href="#" target="_blank" rel="noopener">Explorer</a>
+        <a class="btn secondary" href="#" target="_blank" rel="noopener">Docs</a>
+      </div>
+    </div>
+
+    <footer>
+      Community guide · Not official · DYOR
+    </footer>
+  </div>
+</body>
+</html>
